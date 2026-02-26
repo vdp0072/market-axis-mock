@@ -1,0 +1,15 @@
+.env
+.venv
+node_modules/
+frontend/node_modules/
+frontend/.next/
+/.next/
+dist/
+coverage/
+*.log
+*.local
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
